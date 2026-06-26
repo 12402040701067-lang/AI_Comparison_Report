@@ -28,5 +28,7 @@ Winner:Claude
 ## Final Conclusion
 
 For coding I prefer:Claude
+
 For writing I prefer:Gemini
+
 For learning I prefer:ChatGPT
